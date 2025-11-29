@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main-color: rgb(182, 28, 28);
+    --box-shadow: black;
+    --hover-shadow: rgb(108, 105, 105);
+    
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("pictures/bg.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    width: 28%;
+    max-width: 420px;                 /* keeps it nice on big screens */
+    min-width: 320px;                 /* readable on small screens */
+    margin: 100px auto;
+    padding: 24px;                    /* space inside the box */
+    background: #fff;                 /* the “box” */
+    border: 1px solid #e6e6e6;        /* optional thin border */
+    border-radius: 12px;
+    box-shadow: 0 12px 24px var(--box-shadow);
+    transition: box-shadow 0.2s ease;
+
+  }
+  .container:hover{
+    box-shadow: 0 16px 32px var(--hover-shadow);
+  }
+form{
+    display: flex;
+    flex-direction: column;
+    margin: 30px 0;
+}
+form label{
+    margin: 5px 0;
+}
+form label:hover{
+    color: #180127;
+    
+}
+
+form input{
+    height:55px;
+    margin:5px 0 ;
+    border:1px solid rgb(97, 4, 4);
+    border-radius: 10px;
+    padding: 0 15px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+form input:hover{
+    transform: scale(1.05);
+}
+button{
+    height:50px;
+    background:var(--main-color);
+    border-radius: 3px;
+
+}
+button:hover{
+    transform: scale(1.05);
+}
+h1{
+    text-align: center;
+    margin-top: 30px;
+    position: absolute; 
+    top: 20px;                  /* distance from top edge */
+    left: 50%;
+    color: blanchedalmond;
+    transform: translateX(-50%);/* perfect centering trick */
+    text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+img{
+    width: 50px;
+   
+}
+.pic{
+    text-align: center;
+}
+.pic:hover{
+    transform: scale(1.05);
+}
+h5{
+    text-align: center;
+}
